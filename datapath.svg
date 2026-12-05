@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1730" height="1040" viewBox="0 0 1730 1040" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker>
+<marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#1f2937"/></marker>
+<marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+<marker id="cs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#2563eb"/></marker>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2410c"/></marker>
+<marker id="fs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10,0 L0,5 L10,10 z" fill="#c2410c"/></marker>
+</defs>
+<rect width="1730" height="1040" fill="#ffffff"/>
+<text x="300" y="40" font-size="22" text-anchor="start" fill="#1f2937" font-weight="bold" font-style="normal">4-Stage Pipelined CPU Datapath</text>
+<text x="300" y="64" font-size="13" text-anchor="start" fill="#4b5563" font-weight="normal" font-style="normal">IF  |  ID  |  EX  |  WB          49-bit instruction, 32 x 32-bit registers, ROM 64 x 49, RAM 128 x 32</text>
+<rect x="20" y="90" width="1420" height="840" rx="4" fill="none" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="8,5"/>
+<text x="30" y="110" font-size="15" text-anchor="start" fill="#6b7280" font-weight="bold" font-style="normal">CPU</text>
+<text x="150" y="124" font-size="14" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal">Instruction Fetch (IF)</text>
+<text x="520" y="124" font-size="14" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal">Instruction Decode (ID)</text>
+<text x="960" y="124" font-size="14" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal">Execute (EX)</text>
+<text x="1300" y="124" font-size="14" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal">Write-Back (WB)</text>
+<rect x="270" y="175" width="24" height="660" fill="#e5e7eb" stroke="#374151" stroke-width="1.6"/>
+<text x="286" y="610" font-size="12" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal" transform="rotate(-90 286 610)">IF / ID  pipeline register</text>
+<rect x="760" y="175" width="24" height="660" fill="#e5e7eb" stroke="#374151" stroke-width="1.6"/>
+<text x="776" y="610" font-size="12" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal" transform="rotate(-90 776 610)">ID / EX  pipeline register</text>
+<rect x="1140" y="175" width="24" height="660" fill="#e5e7eb" stroke="#374151" stroke-width="1.6"/>
+<text x="1156" y="610" font-size="12" text-anchor="middle" fill="#374151" font-weight="bold" font-style="normal" transform="rotate(-90 1156 610)">EX / WB  pipeline register</text>
+<rect x="90" y="12" width="170" height="58" rx="4" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.6"/>
+<text x="175.0" y="37.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">ROM</text>
+<text x="175.0" y="53.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">64 x 49-bit</text>
+<rect x="820" y="950" width="330" height="62" rx="4" fill="#f3f4f6" stroke="#1f2937" stroke-width="1.6"/>
+<text x="985.0" y="977.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">RAM</text>
+<text x="985.0" y="992.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">128 x 32-bit  (CS, OE, WR active low)</text>
+<polyline points="0,250 20,250" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="2" y="268" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">clk, rst</text>
+<polyline points="40,90 40,41 90,41" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="44" y="84" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">rst</text>
+<polygon points="50,420 78,442.0 78,508.0 50,530" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="64.0" y="479.0" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">M</text>
+<text x="64.0" y="414" font-size="10" text-anchor="middle" fill="#2563eb" font-weight="normal" font-style="normal">taken</text>
+<rect x="110" y="450" width="60" height="50" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="140.0" y="479.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">PC</text>
+<polyline points="78,475 110,475" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="110" y="590" width="60" height="40" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="140.0" y="614.55" font-size="13" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">+1</text>
+<polyline points="170,475 205,475" fill="none" stroke="#1f2937" stroke-width="1.6"/>
+<circle cx="205" cy="475" r="3.2" fill="#1f2937"/>
+<polyline points="205,475 205,70" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="210" y="380" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">ROMaddr [5:0]</text>
+<polyline points="205,475 205,610 170,610" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="110,610 40,610 40,450 50,450" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="54" y="444" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">0</text>
+<text x="54" y="507" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">1</text>
+<polyline points="245,70 245,300 270,300" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="241" y="290" font-size="11" text-anchor="end" fill="#1f2937" font-weight="normal" font-style="normal">Data</text>
+<text x="241" y="278" font-size="11" text-anchor="end" fill="#1f2937" font-weight="normal" font-style="normal">(49-bit)</text>
+<polyline points="294,300 330,300" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="330" y="190" width="100" height="290" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="380.0" y="324.2" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">Instruction</text>
+<text x="380.0" y="339.2" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">Decoder</text>
+<text x="380.0" y="354.2" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">(49-bit in)</text>
+<polyline points="430,205 760,205" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="436" y="202" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">opcode [48:44]</text>
+<polyline points="430,225 760,225" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="436" y="222" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">mode [43:42]</text>
+<polyline points="430,245 760,245" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="436" y="242" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">dst [36:32]</text>
+<polyline points="430,265 760,265" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="436" y="262" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">imm [31:0]</text>
+<polyline points="430,340 490,340" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="434" y="336" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">src1</text>
+<polyline points="430,380 490,380" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="434" y="376" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">src2</text>
+<rect x="490" y="310" width="120" height="170" rx="4" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="550.0" y="384.2" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">Register File</text>
+<text x="550.0" y="399.2" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">32 x 32</text>
+<text x="550.0" y="414.2" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">(WB bypass)</text>
+<text x="495" y="344" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">AA</text>
+<text x="495" y="384" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">BA</text>
+<text x="605" y="336" font-size="10" text-anchor="end" fill="#1f2937" font-weight="normal" font-style="normal">A</text>
+<text x="605" y="426" font-size="10" text-anchor="end" fill="#1f2937" font-weight="normal" font-style="normal">B</text>
+<text x="520" y="474" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">DA</text>
+<text x="550" y="474" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">D</text>
+<text x="580" y="474" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">RL</text>
+<polygon points="660,320 686,334.0 686,376.0 660,390" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="673.0" y="359.0" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">M</text>
+<polygon points="660,410 686,430.0 686,490.0 660,510" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="673.0" y="464.0" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">M</text>
+<polyline points="610,340 660,340" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="610,430 660,430" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<circle cx="640" cy="265" r="3.2" fill="#1f2937"/>
+<polyline points="640,265 640,490 660,490" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="686,355 760,355" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="728" y="350" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">busA</text>
+<circle cx="720" cy="355" r="3.2" fill="#1f2937"/>
+<polyline points="720,355 720,520 760,520" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="724" y="514" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">store data</text>
+<polyline points="686,460 760,460" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="728" y="455" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">busB</text>
+<rect x="330" y="600" width="130" height="80" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="395.0" y="636.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">Hazard Detect</text>
+<text x="395.0" y="651.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">&amp; Forwarding</text>
+<polyline points="395,480 395,600" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="400" y="560" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">ID: opcode, mode,</text>
+<text x="400" y="573" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">src1, src2</text>
+<polyline points="760,665 460,665" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="630" y="680" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">EX: opcode, mode, dst</text>
+<polyline points="460,620 673,620 673,502" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="470" y="614" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">fwd_B / mode</text>
+<polyline points="460,640 700,640 700,300 673,300 673,325" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="470" y="654" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">fwd_A</text>
+<polyline points="395,680 395,870 140,870 140,500" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<circle cx="282" cy="870" r="3.2" fill="#2563eb"/>
+<polyline points="282,870 282,835" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<circle cx="395" cy="870" r="3.2" fill="#2563eb"/>
+<polyline points="395,870 772,870 772,835" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="150" y="888" font-size="11" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">stall: hold PC (en) and IF/ID, insert NOP into ID/EX</text>
+<text x="146" y="520" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">en</text>
+<polyline points="784,205 1140,205" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="784,225 1140,225" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="784,245 1140,245" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="784,265 1140,265" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="784,355 860,355" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="784,460 860,460" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polygon points="860,320 940,350 940,450 860,480 860,420 878,400 860,380" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+<text x="908" y="405" font-size="14" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">ALU</text>
+<circle cx="900" cy="205" r="3.2" fill="#2563eb"/>
+<polyline points="900,205 900,334" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="904" y="300" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">opcode</text>
+<polygon points="990,380 1016,396.0 1016,444.0 990,460" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="1003.0" y="424.0" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">M</text>
+<text x="1003.0" y="374" font-size="10" text-anchor="middle" fill="#2563eb" font-weight="normal" font-style="normal">LD #imm</text>
+<polyline points="940,400 990,400" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<circle cx="970" cy="265" r="3.2" fill="#1f2937"/>
+<polyline points="970,265 970,440 990,440" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polyline points="1016,420 1140,420" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1070" y="414" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">result</text>
+<circle cx="1060" cy="420" r="3.2" fill="#c2410c"/>
+<polyline points="1060,420 1060,740 648,740 648,375 660,375" fill="none" stroke="#c2410c" stroke-width="1.6" marker-end="url(#f)"/>
+<circle cx="648" cy="460" r="3.2" fill="#c2410c"/>
+<polyline points="648,460 660,460" fill="none" stroke="#c2410c" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="850" y="734" font-size="11" text-anchor="start" fill="#c2410c" font-weight="normal" font-style="normal">EX result forwarded to ID (fwd_A / fwd_B)</text>
+<polyline points="940,440 955,440 955,500 1140,500" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="962" y="494" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">Z N C V (ALU ops only)</text>
+<rect x="860" y="560" width="150" height="60" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="935.0" y="586.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">RAM Control</text>
+<text x="935.0" y="601.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">CS, OE, WR</text>
+<circle cx="845" cy="205" r="3.2" fill="#2563eb"/>
+<polyline points="845,205 845,590 860,590" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="812" y="600" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">opcode,</text>
+<text x="812" y="612" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">mode</text>
+<polyline points="880,620 880,950" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="883" y="645" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">CS</text>
+<polyline points="905,620 905,950" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="908" y="645" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">OE</text>
+<polyline points="930,620 930,950" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="933" y="645" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">WR</text>
+<circle cx="1100" cy="265" r="3.2" fill="#1f2937"/>
+<polyline points="1100,265 1100,950" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1096" y="690" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal" transform="rotate(-90 1096 690)">RAMaddr = imm[6:0]</text>
+<polyline points="784,520 1020,520" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<polygon points="1020,505 1020,535 1048,520" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<polyline points="1010,590 1034,590 1034,529" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="1014" y="604" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">drive when WR=0</text>
+<polyline points="1048,520 1075,520 1075,950" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1069" y="700" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal" transform="rotate(-90 1069 700)">RAM data bus (32-bit, bidirectional)</text>
+<circle cx="1075" cy="880" r="3.2" fill="#1f2937"/>
+<polyline points="1075,880 1200,880 1200,445 1260,445" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1110" y="874" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">RAM read data (valid in WB)</text>
+<polygon points="1260,390 1286,406.0 1286,454.0 1260,470" fill="#ffffff" stroke="#1f2937" stroke-width="1.6"/>
+<text x="1273.0" y="434.0" font-size="10" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">M</text>
+<polyline points="1164,420 1260,420" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="1290" y="280" width="135" height="70" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6"/>
+<text x="1357.5" y="311.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="bold" font-style="normal">Branch / WB</text>
+<text x="1357.5" y="326.7" font-size="12" text-anchor="middle" fill="#1f2937" font-weight="normal" font-style="normal">Control</text>
+<polyline points="1164,205 1360,205 1360,280" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="1250" y="199" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">opcode</text>
+<polyline points="1164,225 1340,225 1340,280" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="1250" y="239" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">mode</text>
+<polyline points="1164,500 1230,500 1230,330 1290,330" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="1236" y="326" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">Z</text>
+<polyline points="1290,345 1273,345 1273,394" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="1279" y="386" font-size="9" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">sel</text>
+<polyline points="1164,265 1185,265 1185,140 30,140 30,500 50,500" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="640" y="135" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">branch target = imm[5:0]</text>
+<polyline points="1425,315 1432,315 1432,155 64,155 64,431" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<circle cx="282" cy="155" r="3.2" fill="#2563eb"/>
+<polyline points="282,155 282,175" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<circle cx="772" cy="155" r="3.2" fill="#2563eb"/>
+<polyline points="772,155 772,175" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<circle cx="1152" cy="155" r="3.2" fill="#2563eb"/>
+<polyline points="1152,155 1152,175" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="820" y="168" font-size="11" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">taken: PC = target, flush IF/ID, ID/EX, EX/WB</text>
+<polyline points="1286,430 1320,430 1320,800 550,800 550,480" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1326" y="520" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">D</text>
+<text x="600" y="795" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">write-back data (D)</text>
+<polyline points="1164,245 1175,245 1175,815 520,815 520,480" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="600" y="811" font-size="10" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">dst (DA)</text>
+<polyline points="1360,350 1360,830 580,830 580,480" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="600" y="845" font-size="10" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">RL (write enable)</text>
+<text x="1462" y="112" font-size="14" text-anchor="start" fill="#1f2937" font-weight="bold" font-style="normal">Legend</text>
+<polyline points="1462,135 1502,135" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="1510" y="139" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">data path</text>
+<polyline points="1462,157 1502,157" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="6,4" marker-end="url(#c)"/>
+<text x="1510" y="161" font-size="11" text-anchor="start" fill="#2563eb" font-weight="normal" font-style="normal">control</text>
+<polyline points="1462,179 1502,179" fill="none" stroke="#c2410c" stroke-width="1.6" marker-end="url(#f)"/>
+<text x="1510" y="183" font-size="11" text-anchor="start" fill="#c2410c" font-weight="normal" font-style="normal">forwarding (EX -&gt; ID)</text>
+<rect x="1462" y="193" width="40" height="14" fill="#e5e7eb" stroke="#374151"/>
+<text x="1510" y="205" font-size="11" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">pipeline register</text>
+<text x="1462" y="245" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="bold" font-style="normal">Instruction format (49-bit)</text>
+<text x="1462" y="262" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">[48:44] opcode  [43:42] mode</text>
+<text x="1462" y="279" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">[41:37] src1  [36:32] dst</text>
+<text x="1462" y="296" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">[31:0] literal (src2 = [4:0])</text>
+<text x="1462" y="313" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">Modes: 00 imm, 01 direct, 10 reg</text>
+<text x="1462" y="339" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="bold" font-style="normal">Hazards</text>
+<text x="1462" y="356" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- EX -&gt; ID forwarding for ALU</text>
+<text x="1462" y="373" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  results and LD #imm</text>
+<text x="1462" y="390" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- WB -&gt; ID: register file bypass</text>
+<text x="1462" y="407" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  (A/B = D when RL and addr = DA)</text>
+<text x="1462" y="424" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- Stall 1 cycle when:</text>
+<text x="1462" y="441" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  LD $addr in EX and ID reads</text>
+<text x="1462" y="458" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  its dst or ID is ST</text>
+<text x="1462" y="475" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  ST in EX and ST in ID</text>
+<text x="1462" y="501" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="bold" font-style="normal">Memory</text>
+<text x="1462" y="518" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- RAM addr/CS/OE/WR set in EX</text>
+<text x="1462" y="535" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- RAM registers CS/OE, so read</text>
+<text x="1462" y="552" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  data is on the bus in WB</text>
+<text x="1462" y="569" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- ST drives the bus when WR = 0</text>
+<text x="1462" y="595" font-size="12.5" text-anchor="start" fill="#1f2937" font-weight="bold" font-style="normal">Branches (BZ, BNZ, BRA)</text>
+<text x="1462" y="612" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- Resolved in WB using Z flag</text>
+<text x="1462" y="629" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- Taken: PC = imm[5:0] and the</text>
+<text x="1462" y="646" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  3 younger instructions flushed</text>
+<text x="1462" y="663" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">- Flags only updated by ALU ops</text>
+<text x="1462" y="680" font-size="11.5" text-anchor="start" fill="#1f2937" font-weight="normal" font-style="normal">  (opcodes 0x03 - 0x0A)</text>
+</svg>
